@@ -3,30 +3,34 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Aprender Inglés en Serio | Formación para Profesionales</title>
-<meta name="description" content="Descubrí los beneficios de aprender inglés para tu cerebro y tu carrera, y elegí entre clases personalizadas o grupales para dar el salto de B1/B2 a C2.">
+<title>English Training | Inglés para trabajar en el exterior</title>
+<meta name="description" content="Entrenamiento 1 a 1 de inglés para trabajar en el exterior: llamadas comerciales, entrevistas e interpretación. Cuando estás listo, te refiero a empresas que están contratando.">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
 
 <link rel="stylesheet" href="styles.css">
+<style>
+  section[id] { scroll-margin-top: 100px; }
+</style>
 </head>
 <body>
 
 <!-- ============ NAV ============ -->
 <header class="nav" id="nav">
   <div class="nav__inner">
-    <a href="index.html" class="nav__brand">
+    <a href="#top" class="nav__brand">
       <span class="nav__brand-code">ENGLISH TRAINING</span>
     </a>
     <nav class="nav__links" id="navLinks">
-      <a href="#beneficios">Beneficios</a>
-      <a href="#formatos">Formatos y precios</a>
-      <a href="clases-personalizadas/index.html">Personalizadas</a>
-      <a href="clases-grupales/index.html">Grupales</a>
+      <a href="#historia">Sobre mí</a>
+      <a href="#bolsa">Referidos</a>
+      <a href="#como-funciona">Cómo funciona</a>
+      <a href="#precio">Precio</a>
+      <a href="#faq">Preguntas</a>
     </nav>
-    <a class="nav__cta" href="https://wa.me/5491141619459?text=Hola%20Nico%2C%20vi%20tu%20web%20y%20quiero%20saber%20m%C3%A1s" target="_blank" rel="noopener">Escribir por WhatsApp</a>
+    <a class="nav__cta" href="#agendar">Agendar diagnóstico</a>
     <button class="nav__toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">
       <span></span><span></span><span></span>
     </button>
@@ -39,105 +43,207 @@
   <section class="hero">
     <div class="hero__grid">
       <div class="hero__copy">
-        <p class="eyebrow"><span class="eyebrow__dot"></span>Formación en Inglés para Profesionales</p>
-        <h1 class="hero__title">Mejorá tu inglés.<br>Convertite en bilingue en tiempo record.</h1>
-        <p class="hero__sub">Mejor memoria, mejor sueldo, más oportunidades. Esto es lo que gana tu cerebro y tu carrera cuando dominás el inglés — y las dos formas en las que podés lograrlo conmigo.</p>
+        <p class="eyebrow"><span class="eyebrow__dot"></span>Inglés para trabajar en el exterior</p>
+        <h1 class="hero__title">De entender inglés<br>a que te contraten afuera.</h1>
+        <p class="hero__sub">Entrenamiento 1 a 1 basado en ventas reales: llamadas comerciales, entrevistas e interpretación, todo el tiempo hablando. Cuando estás listo, te refiero a empresas del exterior que están contratando.</p>
         <div class="hero__actions">
-          <a class="btn btn--primary" href="#formatos">Ver formatos y precios</a>
-          <a class="btn btn--ghost" href="https://wa.me/5491141619459?text=Hola%20Nico%2C%20vi%20tu%20web%20y%20quiero%20saber%20m%C3%A1s" target="_blank" rel="noopener">Escribir por WhatsApp</a>
+          <a class="btn btn--primary" href="#agendar">Agendar 15 min de diagnóstico</a>
+          <a class="btn btn--ghost" href="https://wa.me/5491141619459?text=Hola%20Nico%2C%20vi%20tu%20web%20y%20quiero%20saber%20m%C3%A1s%20del%20English%20Training" target="_blank" rel="noopener">Escribir por WhatsApp</a>
         </div>
-        <p class="hero__note">Formación con foco profesional — no clases de libro de texto.</p>
+        <p class="hero__note">Trabajo con un máximo de 20 horas semanales de clase. Si no hay lugar, quedás en lista de espera.</p>
       </div>
 
-      <div class="board" role="img" aria-label="Panel de salidas: profesionales en formación">
+      <div class="board" role="img" aria-label="Tu itinerario: diagnóstico, entrenamiento y referido">
         <div class="board__header">
-          <span>SALIDAS · PROFESIONALES EN FORMACIÓN</span>
+          <span>TU ITINERARIO</span>
           <span class="board__clock" id="boardClock">--:--</span>
         </div>
         <div class="board__row board__row--head">
-          <span>DESTINO</span><span>NIVEL</span><span>ESTADO</span>
+          <span>ESCALA</span><span>DURACIÓN</span><span>ESTADO</span>
         </div>
         <div class="board__row">
-          <span class="flip" id="flipDestino">ESTADOS UNIDOS</span>
-          <span class="flip flip--sm">C2</span>
-          <span class="board__status">EMBARCANDO</span>
+          <span class="flip">DIAGNÓSTICO</span>
+          <span class="flip flip--sm">15 MIN</span>
+          <span class="board__status">HOY</span>
         </div>
         <div class="board__row board__row--dim">
-          <span>ALEMANIA</span><span>C2</span><span>CONFIRMADO</span>
+          <span>ENTRENAMIENTO</span><span>12 SEM</span><span>PRÓXIMO</span>
         </div>
         <div class="board__row board__row--dim">
-          <span>REMOTO · GLOBAL</span><span>C1</span><span>CONFIRMADO</span>
+          <span>REFERIDO</span><span>—</span><span>AL ESTAR LISTO</span>
         </div>
         <div class="board__foot">Próximo vuelo: el tuyo.</div>
       </div>
     </div>
 
     <figure class="hero__photo">
-      <img src="coworking.jpeg" alt="Nicolás trabajando de forma remota con clientes internacionales">
-      <figcaption>Trabajando con equipos internacionales mientras viajo.</figcaption>
+      <img src="coworking.jpeg" alt="Nicolás trabajando de forma remota para el exterior">
+      <figcaption>Trabajando en remoto para el exterior.</figcaption>
     </figure>
   </section>
 
-  <!-- ============ BENEFICIOS ============ -->
-  <section class="section" id="beneficios">
-    <div class="section__inner">
-      <p class="eyebrow">Por qué invertir en esto</p>
-      <h2>No es solo un idioma. Es una inversión doble.</h2>
-      <p class="section__lede">El inglés cambia dos cosas al mismo tiempo: cómo funciona tu cabeza y qué puertas laborales tenés abiertas.</p>
-
-      <div class="benefit-grid">
-        <div class="benefit-card">
-          <span class="benefit-card__icon">01 · CEREBRO</span>
-          <h3>Tu cerebro entrena distinto</h3>
-          <p>Aprender y usar un segundo idioma exige a tu cerebro cambiar de un sistema a otro constantemente. Distintos estudios asocian el bilingüismo con mejor memoria de trabajo, más atención sostenida y hasta con un retraso en el deterioro cognitivo relacionado con la edad. No es "gimnasia mental" en sentido figurado — es entrenamiento real.</p>
-        </div>
-        <div class="benefit-card">
-          <span class="benefit-card__icon">02 · CARRERA</span>
-          <h3>Tu currículum vale más</h3>
-          <p>Un profesional que puede entrevistarse, negociar y liderar en inglés compite por roles que el resto ni siquiera ve. No es un "plus" en el CV — en muchos rubros hoy es el filtro que decide si tu perfil llega a la segunda entrevista o no.</p>
-        </div>
-        <div class="benefit-card">
-          <span class="benefit-card__icon">03 · OPORTUNIDADES</span>
-          <h3>Tu mercado se agranda</h3>
-          <p>Con inglés profesional dejás de competir solo por puestos locales y empezás a acceder a trabajo remoto internacional, muchas veces pago en dólares o euros. El idioma es lo que te habilita la puerta — lo que pasa después, ya es trabajo tuyo.</p>
-        </div>
+  <!-- ============ HISTORIA / AUTORIDAD ============ -->
+  <section class="section" id="historia">
+    <div class="section__inner section__inner--split">
+      <div class="section__head">
+        <p class="eyebrow">Quién te forma</p>
+        <h2>Mandé miles de CVs y nadie me llamaba.<br>Hasta que cambié dónde buscaba.</h2>
+      </div>
+      <div class="section__body">
+        <p>Soy Nicolás Montanari <br> En 2024, con 26 años y estudiando, pasé 11 meses mandando CVs (15 por día) sin conseguir nada. Tuve que volver a casa de mis viejos porque no podía pagar el alquiler.</p>
+        <p>A fines de 2024 dejé de competir donde compiten todos y empecé a buscar afuera. En dos semanas tenía trabajo remoto para el exterior, y sigo trabajando así hasta hoy. Lo que me abrió la puerta no fue un título: fue el inglés, y saber usarlo en una llamada real.</p>
+        <p>Después entrené a un amigo durante 3 meses y lo referí a la empresa donde yo trabajaba. Entró. Así nació el English Training.</p>
+        <ul class="check-list">
+          <li><strong>4 años en ventas:</strong> el entrenamiento se basa en lo que funciona en una llamada comercial real, con los métodos de Grant Cardone y Keenan + mis años de experiencia trabajando para los rubros mas competitivos del mundo como infoproductos, timeshare y software.</li>
+          <li><strong>Trabajo remoto activo:</strong> hoy trabajo para el exterior. No enseño teoría, enseño lo que uso todos los días.</li>
+          <li><strong>Manager de Mundo Lingo La Plata:</strong> organizo uno de los mayores eventos de intercambio de idiomas de la región.</li>
+        </ul>
+        <blockquote class="pull-quote">"No te enseño inglés de libro de texto. Te entreno para sostener una llamada con un cliente o una entrevista en inglés."</blockquote>
       </div>
     </div>
   </section>
 
-  <!-- ============ ELEGÍ TU FORMATO ============ -->
-  <section class="section section--dark" id="formatos">
+  <!-- ============ REFERIDOS ============ -->
+  <section class="section section--dark" id="bolsa">
     <div class="section__inner">
-      <p class="eyebrow eyebrow--onboard">Elegí cómo avanzar</p>
-      <h2>Dos formas de llegar al mismo destino</h2>
-      <p class="section__lede">Mismo enfoque profesional, mismo objetivo (B1/B2 → C2 y trabajo en el exterior). La diferencia está en el ritmo, el precio y si preferís ir solo/a o acompañado/a.</p>
+      <p class="eyebrow eyebrow--onboard">Lo que nadie más te ofrece</p>
+      <h2>No solo te preparo. Te refiero.</h2>
+      <p class="section__lede">Hay empresas del exterior que buscan gente de habla hispana todo el tiempo, sobre todo de <strong>interpretación remota</strong>. Del otro lado hay muchísima gente capaz que no sabe dónde buscar o que no pasa la entrevista en inglés. Cuando estás listo, te paso las oportunidades y te refiero.</p>
+      <p class="section__lede">Para que quede claro: <strong>no te cobro por referirte.</strong> Si una empresa te contrata, me da un pequeño bono. Por eso me conviene que llegues bien preparado.</p>
 
-      <div class="choice-grid">
-        <article class="choice-card">
-          <span class="choice-card__tag">Clases grupales</span>
-          <h3>Grupo reducido</h3>
-          <p class="choice-card__price">$30.000 ARS <span>≈ USD $20 / mes</span></p>
-          <ul>
-            <li>Grupos de máximo 5 personas, nivel similar</li>
-            <li>Mismo enfoque: entrevistas, reuniones, negociación real</li>
-            <li>Acceso a la bolsa de trabajo</li>
-            <li>Ideal si preferís practicar junto a otros y cuidar el presupuesto</li>
-          </ul>
-          <a class="btn btn--ghost" href="clases-grupales/index.html">Ver clases grupales</a>
-        </article>
+      <div class="stub-row">
+        <div class="stub">
+          <span class="stub__label">ÁREA</span>
+          <span class="stub__value">INTERPRETACIÓN</span>
+          <span class="stub__meta">Remoto · por minuto</span>
+        </div>
+        <div class="stub">
+          <span class="stub__label">ÁREA</span>
+          <span class="stub__value">VENTAS</span>
+          <span class="stub__meta">SDR · remoto</span>
+        </div>
+        <div class="stub">
+          <span class="stub__label">ÁREA</span>
+          <span class="stub__value">ATENCIÓN</span>
+          <span class="stub__meta">Clientes del exterior</span>
+        </div>
+      </div>
 
-        <article class="choice-card choice-card--featured">
-          <span class="choice-card__tag">Clases personalizadas</span>
-          <h3>1 a 1, a tu ritmo</h3>
-          <p class="choice-card__price">$20.000 ARS <span>≈ USD $15 / clase</span></p>
-          <ul>
-            <li>Clases individuales de 1 hora, 100% a tu medida</li>
-            <li>Plan armado según tu industria y tu objetivo puntual</li>
-            <li>Acceso a la bolsa de trabajo</li>
-            <li>Ideal si tenés una meta puntual (entrevista, mudanza, ascenso) y querés ir más rápido</li>
-          </ul>
-          <a class="btn btn--primary" href="clases-personalizadas/index.html">Ver clases personalizadas</a>
-        </article>
+      <p class="section__lede">Mi primer alumno de interpretación pasó todas las pruebas de ingreso de la empresa antes de terminar su segundo mes de entrenamiento, sin dejar su trabajo actual.</p>
+    </div>
+  </section>
+
+  <!-- ============ OBJECIÓN IA ============ -->
+  <section class="section" id="ia">
+    <div class="section__inner section__inner--narrow">
+      <p class="eyebrow">La pregunta que todos hacen</p>
+      <h2>¿Para qué pagar un profesor si puedo practicar con IA gratis?</h2>
+      <p>Podés, y de hecho te lo recomiendo como complemento. Practicar vocabulario o corregir gramática con una IA está bien.</p>
+      <p>Pero cuando estás del otro lado de una entrevista real, con un reclutador evaluándote en vivo, o en una llamada con un cliente que espera que respondas ya, ningún bot te da lo que necesitás: <strong>el aval de alguien que ya pasó por ahí y te dice, con certeza, que estás listo.</strong></p>
+      <p>Yo no solo corrijo tu inglés. Te preparo para el momento real, con feedback humano, tono, timing y contexto que ninguna IA simula con la misma precisión. La IA practica con vos. Yo te preparo para que ganes.</p>
+    </div>
+  </section>
+
+  <!-- ============ CÓMO FUNCIONA ============ -->
+  <section class="section section--dark" id="como-funciona">
+    <div class="section__inner">
+      <p class="eyebrow eyebrow--onboard">Tu itinerario</p>
+      <h2>Cuatro escalas hasta el despegue</h2>
+
+      <div class="gates">
+        <div class="gate">
+          <span class="gate__code">GATE 1</span>
+          <h3>Check-in</h3>
+          <p>Videollamada de 15 minutos sin costo. Vemos dónde estás hoy y qué buscás: trabajo nuevo, ingreso extra o interpretación.</p>
+        </div>
+        <div class="gate">
+          <span class="gate__code">GATE 2</span>
+          <h3>Plan</h3>
+          <p>Si ya tenés buen nivel, entrás directo al English Training. Si todavía no, arrancamos con una nivelación hasta llegar.</p>
+        </div>
+        <div class="gate">
+          <span class="gate__code">GATE 3</span>
+          <h3>Embarque</h3>
+          <p>Una clase semanal de 1 hora, todo el tiempo hablando: simulacros de llamadas comerciales, interpretación y entrevistas.</p>
+        </div>
+        <div class="gate">
+          <span class="gate__code">GATE 4</span>
+          <h3>Despegue</h3>
+          <p>Cuando estás listo, te paso las oportunidades y te refiero a empresas que están contratando.</p>
+        </div>
+      </div>
+
+      <div class="format-bar">
+        <div><span class="format-bar__label">Formato</span>Clases individuales de 1 hora por semana</div>
+        <div><span class="format-bar__label">Modalidad</span>Online, por Google Meet</div>
+        <div><span class="format-bar__label">Nivel de entrada</span>Cualquiera: lo vemos en el diagnóstico</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ GARANTÍA ============ -->
+  <section class="section" id="garantia">
+    <div class="section__inner section__inner--narrow">
+      <p class="eyebrow">Mi compromiso</p>
+      <h2>Si en 3 meses no conseguiste trabajo, no te dejo solo.</h2>
+      <p>No te prometo un trabajo: eso depende también de vos y de cada empresa. Lo que sí te prometo es esto: si completaste las 12 semanas de entrenamiento, viniste a las clases y aplicaste a las oportunidades que te pasé, <strong>seguís entrenando sin costo en las clases grupales y con acceso a las ofertas mientras seguís buscando.</strong></p>
+    </div>
+  </section>
+
+  <!-- ============ PRECIO ============ -->
+  <section class="section section--dark" id="precio">
+    <div class="section__inner">
+      <p class="eyebrow eyebrow--onboard">Tu pasaje</p>
+      <h2>Invertí en vos, no en promesas</h2>
+      <p class="price__tag"><span class="price__amount">$20.000 ARS</span><span class="price__alt">≈ USD 15</span><span class="price__unit">/ clase semanal de 1 hora</span></p>
+      <p class="price__copy">Pagás semana a semana, antes de cada clase. Si una semana no podés, reprogramamos avisando con 24 horas de anticipación.</p>
+      <p class="price__copy">No hay clase de prueba gratuita: trabajo con gente que va en serio. Lo que sí es sin costo es el diagnóstico de 15 minutos, para ver si el entrenamiento es para vos.</p>
+      <p class="price__copy">¿Preferís aprender en grupo? Hay una Nivelación grupal online los lunes a las 20 h, desde febrero de 2027, a $40.000 por mes. Consultalo en el diagnóstico.</p>
+    </div>
+  </section>
+
+  <!-- ============ AGENDAR ============ -->
+  <section class="section" id="agendar">
+    <div class="section__inner section__inner--narrow">
+      <p class="eyebrow">Check-in</p>
+      <h2>Agendá tu videollamada de 15 minutos</h2>
+      <p>Vemos dónde estás hoy y qué necesitás para llegar a donde querés. No te preocupes por tu nivel: estés donde estés, armamos el camino para llegar.</p>
+      <!-- Google Calendar Appointment Scheduling begin -->
+      <div style="background: #ffffff; border-radius: 16px; padding: 12px; margin: 24px 0; overflow: hidden; box-sizing: border-box; color-scheme: light;">
+        <iframe src="https://calendar.google.com/calendar/appointments/schedules/AcZssZ0f4z2yMoUEV86DAZbsf5L8B65rRreFaUkzTClIhWz4znn4BNrL5HDKcOjeUZH08LXHaNxCUnjI?gv=true" style="border: 0; display: block; background: #ffffff; color-scheme: light;" width="100%" height="700" frameborder="0" title="Agendar diagnóstico de 15 minutos"></iframe>
+      </div>
+      <!-- end Google Calendar Appointment Scheduling -->
+      <p>¿Ningún horario te queda bien? <a href="https://wa.me/5491141619459?text=Hola%20Nico%2C%20quiero%20agendar%20el%20diagn%C3%B3stico%20pero%20no%20encuentro%20horario" target="_blank" rel="noopener">Escribime por WhatsApp</a> y lo coordinamos.</p>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section class="section" id="faq">
+    <div class="section__inner section__inner--narrow">
+      <p class="eyebrow">Antes de agendar</p>
+      <h2>Preguntas frecuentes</h2>
+
+      <div class="accordion" id="accordion">
+        <div class="accordion__item">
+          <button class="accordion__trigger" aria-expanded="false">¿Y si mi nivel es bajo?</button>
+          <div class="accordion__panel"><p>No importa. En el diagnóstico vemos dónde estás. Si todavía no llegás al nivel del English Training, arrancamos con una nivelación (individual o grupal) hasta que estés listo.</p></div>
+        </div>
+        <div class="accordion__item">
+          <button class="accordion__trigger" aria-expanded="false">¿Esto es real o es una estafa?</button>
+          <div class="accordion__panel"><p>Entiendo la desconfianza: hay mucho humo con esto de trabajar afuera. Por eso nunca te cobro por referirte. Cobro por el entrenamiento, clase a clase, sin pagar meses por adelantado. Y en el diagnóstico me conocés antes de decidir nada.</p></div>
+        </div>
+        <div class="accordion__item">
+          <button class="accordion__trigger" aria-expanded="false">¿Me garantizás un trabajo?</button>
+          <div class="accordion__panel"><p>No, y desconfiá de quien te lo garantice. Lo que hago es prepararte para pasar las entrevistas y pruebas en inglés, y referirte a empresas que están contratando. Si en 3 meses no conseguiste trabajo y cumpliste con todo, seguís entrenando sin costo.</p></div>
+        </div>
+        <div class="accordion__item">
+          <button class="accordion__trigger" aria-expanded="false">¿Cuánto tiempo lleva?</button>
+          <div class="accordion__panel"><p>El English Training dura 12 semanas, con una clase por semana. Depende de tu punto de partida, pero en ese tiempo vas a notar el cambio en cómo te manejás en una llamada o una entrevista real.</p></div>
+        </div>
+        <div class="accordion__item">
+          <button class="accordion__trigger" aria-expanded="false">¿Sirve si no trabajo en ventas?</button>
+          <div class="accordion__panel"><p>Sí. Las técnicas de venta te sirven para cualquier entrevista (al final, te estás vendiendo a vos), y los puestos más accesibles hoy son de interpretación, atención al cliente y ventas.</p></div>
+        </div>
       </div>
     </div>
   </section>
@@ -145,11 +251,12 @@
   <!-- ============ CTA FINAL ============ -->
   <section class="cta-final">
     <div class="section__inner">
-      <p class="eyebrow">¿No estás seguro/a cuál elegir?</p>
-      <h2>Escribime y lo vemos juntos</h2>
-      <p>Contame tu situación y tu objetivo, y te digo qué formato te conviene más.</p>
+      <p class="eyebrow">Última llamada</p>
+      <h2>¿Listo para el salto?</h2>
+      <p>Agendá 15 minutos, vemos tu nivel juntos y armamos tu plan.</p>
       <div class="hero__actions hero__actions--center">
-        <a class="btn btn--primary" href="https://wa.me/5491141619459?text=Hola%20Nico%2C%20vi%20tu%20web%20y%20no%20s%C3%A9%20si%20conviene%20clases%20grupales%20o%20personalizadas" target="_blank" rel="noopener">Contactar por WhatsApp</a>
+        <a class="btn btn--primary" href="#agendar">Agendar diagnóstico</a>
+        <a class="btn btn--ghost" href="https://wa.me/5491141619459?text=Hola%20Nico%2C%20vi%20tu%20web%20y%20quiero%20saber%20m%C3%A1s%20del%20English%20Training" target="_blank" rel="noopener">Contactar por WhatsApp</a>
       </div>
     </div>
   </section>
@@ -158,16 +265,10 @@
 
 <footer class="footer">
   <div class="section__inner footer__inner">
-    <span>© 2026 Nicolás Montanari — Formación en Inglés para Profesionales</span>
+    <span>© 2026 Nicolás Montanari · English Training</span>
     <a href="https://wa.me/5491141619459" target="_blank" rel="noopener">WhatsApp</a>
   </div>
 </footer>
-
-<!-- ============ TOAST DE VIEWERS ============ -->
-<div class="viewer-toast" id="viewerToast" role="status" aria-live="polite">
-  <span class="viewer-toast__dot"></span>
-  <span id="viewerToastText">7 personas están viendo esta página.</span>
-</div>
 
 <script src="script.js"></script>
 </body>
