@@ -941,3 +941,41 @@ button { font: inherit; cursor: pointer; background: none; border: none; color: 
 }
 
 .choice-card .btn { align-self: flex-start; margin-top: auto; }
+/* ============================================================
+   AJUSTES RESPONSIVE (celular)
+============================================================ */
+/* Tarjetas de áreas: una por fila en celular, texto que nunca se sale */
+.stub-row {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr));
+}
+
+.stub { min-width: 0; }
+
+.stub__value {
+  font-size: clamp(1.25rem, 0.95rem + 1.4vw, 1.8rem);
+  line-height: 1.15;
+  overflow-wrap: anywhere;
+  hyphens: auto;
+}
+
+/* Títulos largos no rompen el ancho de pantalla */
+h1, h2, h3 { overflow-wrap: break-word; hyphens: auto; }
+
+/* El menú fijo no tapa los títulos al navegar */
+section[id] { scroll-margin-top: 100px; }
+
+@media (max-width: 480px) {
+  .section__inner { padding: var(--space-4) 1.1rem; }
+  .hero { padding: var(--space-4) 1.1rem var(--space-3); }
+
+  /* Tablero del hero más compacto */
+  .board__row {
+    grid-template-columns: 1.3fr 0.7fr 1fr;
+    font-size: 0.74rem;
+    padding: 0.8rem 0.9rem;
+  }
+  .board__status { font-size: 0.68rem; }
+
+  /* Botones a todo el ancho, más fáciles de tocar */
+  .hero__actions .btn { width: 100%; }
+}
